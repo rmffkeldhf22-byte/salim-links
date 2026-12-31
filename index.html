@@ -367,9 +367,9 @@
     var raw = String(query == null ? "" : query).toLowerCase().trim();
     if (!raw) return true;
     var compact = raw.replace(/\s+/g, "");
-    // 번호 검색: "1", "01", "1번" → 번호 일치
+    // 번호 검색: "1", "01", "1번" → 번호만으로 정확히 일치
     var m = compact.match(/^0*(\d+)번?$/);
-    if (m && parseInt(m[1], 10) === it.number) return true;
+    if (m) return parseInt(m[1], 10) === it.number;
     // 단어별 AND 검색 (상품명·태그·번호)
     var tokens = raw.split(/[\s,]+/).filter(Boolean);
     var hay = haystack(it);
