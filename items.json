@@ -1,0 +1,24 @@
+[
+  {
+    "number": 1,
+    "name": "코멧 사선컷팅 일반형 테이프 클리너 리필 (16cm x 12m)",
+    "price": "10,890원",
+    "date": "2026-12-30",
+    "tags": ["코트", "먼지", "테이프", "클리너", "리필", "생활용품"],
+    "image": "img/01.jpg",
+    "short_url": "https://youtube.com/shorts/Ynx7FC5-NwQ",
+    "url": "https://link.coupang.com/a/jT5Khjz9BA",
+    "status": "active"
+  },
+  {
+    "number": 2,
+    "name": "필립스 보풀제거기",
+    "price": "11,900원",
+    "date": "2026-12-31",
+    "tags": ["니트", "보풀", "겨울", "필립스", "보풀제거기", "가전"],
+    "image": "img/02.jpg",
+    "short_url": "https://youtube.com/shorts/PE9N17td2Zg",
+    "url": "",
+    "status": "pending"
+  }
+]
