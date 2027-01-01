@@ -20,6 +20,17 @@
     "short_url": "https://youtube.com/shorts/PE9N17td2Zg",
     "url": "https://link.coupang.com/a/jVHCaAJzVY",
     "status": "active"
+  },
+  {
+    "number": 3,
+    "name": "프리라벨 무선 차량용 진공 청소기 에어건",
+    "price": "26,900원",
+    "date": "2027-01-01",
+    "tags": ["차량청소", "진공청소기", "에어건", "차시트", "틈새", "무선"],
+    "image": "img/03.jpg",
+    "short_url": "https://youtube.com/shorts/8lEYAaSmM0o",
+    "url": "",
+    "status": "pending"
   }
 ]
 
