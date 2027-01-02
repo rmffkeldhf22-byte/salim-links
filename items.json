@@ -31,6 +31,17 @@
     "short_url": "https://youtube.com/shorts/8lEYAaSmM0o",
     "url": "https://link.coupang.com/a/jWKtcIPynI",
     "status": "active"
+  },
+  {
+    "number": 4,
+    "name": "코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너 1개",
+    "price": "9,810원",
+    "date": "2027-01-02",
+    "tags": ["바닥청소", "밀대걸레", "스프레이", "걸레", "청소", "생활용품"],
+    "image": "img/04.jpg",
+    "short_url": "https://youtube.com/shorts/vxOdEKhlCo4",
+    "url": "",
+    "status": "pending"
   }
 ]
 
